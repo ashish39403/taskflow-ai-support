@@ -1,0 +1,98 @@
+[
+  {
+    "document_id": "KB-001",
+    "filename": "kb-001-plans-and-pricing.md",
+    "title": "Plans and pricing",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-002",
+    "filename": "kb-002-getting-started.md",
+    "title": "Getting started with TaskFlow",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-003",
+    "filename": "kb-003-team-permissions.md",
+    "title": "Team members and workspace permissions",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-004",
+    "filename": "kb-004-account-access.md",
+    "title": "Account access and password recovery",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-005",
+    "filename": "kb-005-billing-subscriptions.md",
+    "title": "Subscriptions, invoices and billing",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-006",
+    "filename": "kb-006-refund-policy.md",
+    "title": "Refund and cancellation policy",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-007",
+    "filename": "kb-007-troubleshooting.md",
+    "title": "Troubleshooting web and performance issues",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-008",
+    "filename": "kb-008-notifications-integrations.md",
+    "title": "Notifications and integrations",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-009",
+    "filename": "kb-009-files-and-data.md",
+    "title": "Files, exports and data retention",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-010",
+    "filename": "kb-010-security-support.md",
+    "title": "Security and safe support communications",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-011",
+    "filename": "kb-011-support-operations.md",
+    "title": "Support operating and escalation policy",
+    "version": "1.0",
+    "visibility": "internal",
+    "effective_date": "2026-12-01"
+  },
+  {
+    "document_id": "KB-012",
+    "filename": "kb-012-product-limitations.md",
+    "title": "Product limitations and feature requests",
+    "version": "1.0",
+    "visibility": "public",
+    "effective_date": "2026-12-01"
+  }
+]
